@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Hide Objectives
+## Notes: Hides the whole objective tracker, the "All Objectives" bar and the quests below it. /hideobjectives shows or hides it.
+## Version: 1.1
+## SavedVariables: HideObjectivesShown
+HideObjectives.lua
